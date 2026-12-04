@@ -3,7 +3,7 @@
 # KUNAL SHARMA
 ### FULL STACK DEVELOPER
 
-`WEB DEVELOPMENT` • `SYSTEMS` • `OPEN SOURCE`
+`AI APPS` • `RAG SYSTEMS` • `MOBILE` • `CRMs` • `WEBSITES`
 
 ---
 
@@ -11,11 +11,12 @@
 
 ### 01 / BIOGRAPHY
 
-> Full stack developer focused on building scalable, performant, and modern web applications. Driven by minimal design, robust code, and continuous learning.
+> Full stack dev building AI-powered apps, RAG systems, mobile apps, CRMs & websites.
 
-- **Role** &nbsp;&mdash;&nbsp; Full Stack Web Developer
+- **Role** &nbsp;&mdash;&nbsp; Full Stack Developer
 - **Stack** &nbsp;&mdash;&nbsp; TypeScript • Next.js • React • Node.js • PostgreSQL
-- **Interests** &nbsp;&mdash;&nbsp; Web Architecture, Developer Tools, Open Source
+- **Builds** &nbsp;&mdash;&nbsp; AI-Powered Apps, RAG Systems, Mobile Apps, CRMs, Websites
+- **Location** &nbsp;&mdash;&nbsp; Noida, India
 - **Status** &nbsp;&mdash;&nbsp; Building in public
 
 ---
@@ -88,6 +89,8 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GITHUB-kunalsharmagithb-121212?style=flat-square&logo=github&logoColor=white)](https://github.com/kunalsharmagithb)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-developerkunalsharma-121212?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/developerkunalsharma/)
+[![X](https://img.shields.io/badge/X-connecttokunal-121212?style=flat-square&logo=x&logoColor=white)](https://x.com/connecttokunal)
 
 </div>
 
