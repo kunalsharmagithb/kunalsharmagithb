@@ -54,9 +54,21 @@
 ### 03 / METRICS & ACTIVITY
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=kunalsharmagithb&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&icon_color=ffffff&text_color=999999" height="150" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=kunalsharmagithb&theme=transparent&hide_border=true&stroke=ffffff&background=00000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff" height="150" alt="GitHub Streak"/>
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kunalsharmagithb&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=999999" height="150" alt="Top Languages"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=kunalsharmagithb&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&icon_color=ffffff&text_color=999999&ring_color=ffffff&cache_seconds=14400">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=kunalsharmagithb&show_icons=true&theme=transparent&hide_border=true&title_color=121212&icon_color=121212&text_color=555555&ring_color=121212&cache_seconds=14400">
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=kunalsharmagithb&show_icons=true&theme=transparent&hide_border=true&title_color=121212&icon_color=121212&text_color=555555&ring_color=121212&cache_seconds=14400" height="150" alt="GitHub Stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/streak?username=kunalsharmagithb&theme=transparent&hide_border=true&stroke=ffffff&background=00000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=999999&dates=999999">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/streak?username=kunalsharmagithb&theme=transparent&hide_border=true&stroke=121212&background=00000000&ring=121212&fire=121212&currStreakNum=121212&sideNums=121212&currStreakLabel=121212&sideLabels=555555&dates=555555">
+    <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=kunalsharmagithb&theme=transparent&hide_border=true&stroke=121212&background=00000000&ring=121212&fire=121212&currStreakNum=121212&sideNums=121212&currStreakLabel=121212&sideLabels=555555&dates=555555" height="150" alt="GitHub Streak"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kunalsharmagithb&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=999999&cache_seconds=14400">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kunalsharmagithb&layout=compact&theme=transparent&hide_border=true&title_color=121212&text_color=555555&cache_seconds=14400">
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kunalsharmagithb&layout=compact&theme=transparent&hide_border=true&title_color=121212&text_color=555555&cache_seconds=14400" height="150" alt="Top Languages"/>
+  </picture>
 </div>
 
 <br />
